@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QAF Coffee & Eatery | Premium Coffee Experience</title>
+  <meta name="description" content="QAF Coffee & Eatery – Nikmati kopi premium dan hidangan lezat dalam suasana yang nyaman. Temukan cita rasa terbaik di setiap tegukan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <div class="logo-text">
+          <span class="logo-main">QAF</span>
+          <span class="logo-sub">Coffee & Eatery</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-cta" id="nav-cta-btn" onclick="scrollToSection('contact')">Reservasi</button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="floating-beans">
+      <div class="bean bean-1">☕</div>
+      <div class="bean bean-2">✦</div>
+      <div class="bean bean-3">☕</div>
+      <div class="bean bean-4">✦</div>
+      <div class="bean bean-5">☕</div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline">Est. 2023 · Premium Experience</p>
+      <h1 class="hero-title">
+        Setiap Tegukan<br/>
+        <em>Bercerita</em>
+      </h1>
+      <p class="hero-desc">
+        Temukan harmoni sempurna antara kopi pilihan, hidangan lezat, dan suasana yang hangat di QAF Coffee & Eatery.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="scrollToSection('menu')">Lihat Menu</button>
+        <button class="btn-outline" onclick="scrollToSection('about')">Tentang Kami</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Menu Pilihan</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">1K+</span>
+          <span class="stat-label">Pelanggan Setia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Rating Kami</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-card about-img-main">
+            <img src="images/about-main.jpg" alt="QAF Coffee interior" onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="img-placeholder-content">
+              <span>🏡</span>
+              <p>Suasana Kafe</p>
+            </div>
+          </div>
+          <div class="about-img-card about-img-accent">
+            <img src="images/about-accent.jpg" alt="Coffee making process" onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="img-placeholder-content">
+              <span>☕</span>
+              <p>Proses Brewing</p>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">3+</span>
+            <span class="badge-text">Tahun Melayani</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">Tentang Kami</span>
+          <h2 class="section-title">Passion Kami adalah <em>Kopi & Makanan</em></h2>
+          <p class="about-text">
+            QAF Coffee & Eatery lahir dari cinta mendalam terhadap dunia kopi dan kuliner. Kami hadir dengan misi sederhana namun bermakna: menciptakan ruang di mana setiap orang bisa menikmati waktu terbaik mereka.
+          </p>
+          <p class="about-text">
+            Dari biji kopi yang dipilih dengan cermat hingga setiap sajian yang diracik dengan cinta, kami percaya bahwa pengalaman ngopi yang sempurna dimulai dari detail-detail kecil yang kami jaga dengan sepenuh hati.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">🌱</div>
+              <div>
+                <h4>Bahan Berkualitas</h4>
+                <p>Biji kopi pilihan dari berbagai daerah Indonesia</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">👨‍🍳</div>
+              <div>
+                <h4>Barista Terlatih</h4>
+                <p>Tim barista berpengalaman yang passionate</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🏡</div>
+              <div>
+                <h4>Suasana Nyaman</h4>
+                <p>Desain interior yang hangat dan instagrammable</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Menu Kami</span>
+        <h2 class="section-title">Pilihan untuk Setiap <em>Selera</em></h2>
+        <p class="section-desc">Dari espresso klasik hingga minuman signature kami yang unik, semua tersedia untuk memanjakan harimu.</p>
+      </div>
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="menu-tab active" onclick="filterMenu('all')" id="tab-all">Semua</button>
+        <button class="menu-tab" onclick="filterMenu('coffee')" id="tab-coffee">Kopi</button>
+        <button class="menu-tab" onclick="filterMenu('noncoffee')" id="tab-noncoffee">Non-Kopi</button>
+        <button class="menu-tab" onclick="filterMenu('food')" id="tab-food">Makanan</button>
+        <button class="menu-tab" onclick="filterMenu('dessert')" id="tab-dessert">Dessert</button>
+      </div>
+      <div class="menu-grid" id="menu-grid">
+
+        <!-- COFFEE -->
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">☕</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag coffee">Kopi</span>
+              <span class="menu-badge">Bestseller</span>
+            </div>
+            <h3 class="menu-name">QAF Signature Latte</h3>
+            <p class="menu-desc">Espresso double shot dengan susu segar dan vanilla syrup khas QAF</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 35.000</span>
+              <button class="menu-order-btn" onclick="openOrder('QAF Signature Latte', 'Rp 35.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🖤</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag coffee">Kopi</span>
+            </div>
+            <h3 class="menu-name">Black Arabica Cold Brew</h3>
+            <p class="menu-desc">Cold brew 18 jam dari biji arabika Gayo, bold dan smooth</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 32.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Black Arabica Cold Brew', 'Rp 32.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🥛</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag coffee">Kopi</span>
+              <span class="menu-badge new">Baru</span>
+            </div>
+            <h3 class="menu-name">Brown Sugar Oat Latte</h3>
+            <p class="menu-desc">Espresso dengan oat milk dan karamel gula aren yang kaya rasa</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 38.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Brown Sugar Oat Latte', 'Rp 38.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🍵</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag coffee">Kopi</span>
+            </div>
+            <h3 class="menu-name">Cappuccino Klasik</h3>
+            <p class="menu-desc">Perpaduan sempurna espresso, steamed milk, dan foam yang lembut</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 28.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Cappuccino Klasik', 'Rp 28.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- NON-COFFEE -->
+        <div class="menu-card" data-category="noncoffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🍵</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag noncoffee">Non-Kopi</span>
+              <span class="menu-badge">Populer</span>
+            </div>
+            <h3 class="menu-name">Matcha Latte Premium</h3>
+            <p class="menu-desc">Matcha ceremonial grade Jepang dengan susu segar pilihan</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 36.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Matcha Latte Premium', 'Rp 36.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="noncoffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🍓</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag noncoffee">Non-Kopi</span>
+            </div>
+            <h3 class="menu-name">Mixed Berry Smoothie</h3>
+            <p class="menu-desc">Blended strawberry, blueberry, dan raspberry segar menyegarkan</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 33.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Mixed Berry Smoothie', 'Rp 33.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="noncoffee">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🌿</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag noncoffee">Non-Kopi</span>
+            </div>
+            <h3 class="menu-name">Teh Tarik Spesial</h3>
+            <p class="menu-desc">Teh pilihan dengan susu kental manis, ditarik dengan keahlian</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 22.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Teh Tarik Spesial', 'Rp 22.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOOD -->
+        <div class="menu-card" data-category="food">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🥐</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag food">Makanan</span>
+              <span class="menu-badge">Favorit</span>
+            </div>
+            <h3 class="menu-name">Avocado Toast</h3>
+            <p class="menu-desc">Roti sourdough panggang dengan alpukat segar, telur poached, dan micro greens</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 45.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Avocado Toast', 'Rp 45.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="food">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🍝</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag food">Makanan</span>
+            </div>
+            <h3 class="menu-name">Pasta Aglio e Olio</h3>
+            <p class="menu-desc">Spaghetti dengan bawang putih, olive oil, dan parmesan premium</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 55.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Pasta Aglio e Olio', 'Rp 55.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="food">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🥪</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag food">Makanan</span>
+            </div>
+            <h3 class="menu-name">Club Sandwich</h3>
+            <p class="menu-desc">Triple decker dengan ayam panggang, keju, sayuran segar, dan saus spesial</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 48.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Club Sandwich', 'Rp 48.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESSERT -->
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🍰</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag dessert">Dessert</span>
+              <span class="menu-badge">Chef's Pick</span>
+            </div>
+            <h3 class="menu-name">Tiramisu QAF</h3>
+            <p class="menu-desc">Tiramisu klasik dengan espresso kami, mascarpone premium, dan cocoa</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 40.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Tiramisu QAF', 'Rp 40.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-card-img">
+            <span class="menu-emoji">🧇</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <span class="menu-category-tag dessert">Dessert</span>
+            </div>
+            <h3 class="menu-name">Belgian Waffle</h3>
+            <p class="menu-desc">Waffle renyah dengan whipped cream, buah segar, dan maple syrup</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 35.000</span>
+              <button class="menu-order-btn" onclick="openOrder('Belgian Waffle', 'Rp 35.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Galeri</span>
+        <h2 class="section-title">Momen yang Selalu <em>Dikenang</em></h2>
+        <p class="section-desc">Setiap sudut QAF Coffee & Eatery menyimpan cerita yang indah.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large">
+          <div class="gallery-placeholder">
+            <span>☕</span>
+            <p>Latte Art</p>
+          </div>
+          <div class="gallery-overlay">
+            <span>Latte Art</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🏡</span>
+            <p>Interior</p>
+          </div>
+          <div class="gallery-overlay">
+            <span>Interior</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🌅</span>
+            <p>Pagi Hari</p>
+          </div>
+          <div class="gallery-overlay">
+            <span>Pagi di QAF</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>🍰</span>
+            <p>Dessert</p>
+          </div>
+          <div class="gallery-overlay">
+            <span>Dessert Selection</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <div class="gallery-placeholder">
+            <span>👨‍🍳</span>
+            <p>Dapur Kami</p>
+          </div>
+          <div class="gallery-overlay">
+            <span>Dapur Kami</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimoni</span>
+        <h2 class="section-title">Kata Mereka tentang <em>QAF</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"QAF Coffee & Eatery jadi tempat favoritku untuk kerja remote. Kopinya enak banget dan WiFi-nya kencang. Suasananya juga cozy banget!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AR</div>
+            <div>
+              <strong>Aufa Rahman</strong>
+              <span>Mahasiswa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Signature Latte-nya juara! Saya sudah mencoba banyak kafe, tapi QAF punya keunikan tersendiri. Wajib dicoba untuk pecinta kopi sejati."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">DS</div>
+            <div>
+              <strong>Diana Sari</strong>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Tiramisu QAF adalah yang terbaik yang pernah saya coba di kota ini. Perfectly balanced antara kopi dan cream-nya. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">BW</div>
+            <div>
+              <strong>Bagas Wicaksono</strong>
+              <span>Pelanggan Setia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">Kunjungi & <em>Reservasi</em></h2>
+        <p class="section-desc">Kami siap menyambut Anda dengan hangat. Reservasi sekarang untuk pengalaman terbaik.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Kopi Nusantara No. 88<br/>Kota Anda, Indonesia</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Jam Buka</h4>
+              <p>Senin – Jumat: 07.00 – 22.00<br/>Sabtu – Minggu: 08.00 – 23.00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h4>Kontak</h4>
+              <p>+62 812-3456-7890<br/>hello@qafcoffee.id</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-btn" id="social-instagram" aria-label="Instagram">
+              <span>📸</span> Instagram
+            </a>
+            <a href="#" class="social-btn" id="social-whatsapp" aria-label="WhatsApp">
+              <span>💬</span> WhatsApp
+            </a>
+            <a href="#" class="social-btn" id="social-tiktok" aria-label="TikTok">
+              <span>🎵</span> TikTok
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" onsubmit="submitForm(event)">
+            <h3>Buat Reservasi</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Nama Lengkap</label>
+                <input type="text" id="form-name" name="name" placeholder="Nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="form-phone">No. Telepon</label>
+                <input type="tel" id="form-phone" name="phone" placeholder="+62 xxx" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-date">Tanggal Kunjungan</label>
+              <input type="date" id="form-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="form-guests">Jumlah Tamu</label>
+              <select id="form-guests" name="guests">
+                <option value="1">1 orang</option>
+                <option value="2" selected>2 orang</option>
+                <option value="3">3 orang</option>
+                <option value="4">4 orang</option>
+                <option value="5+">5+ orang</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Catatan Khusus</label>
+              <textarea id="form-message" name="message" rows="3" placeholder="Ada permintaan khusus? Tulis di sini..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit" id="form-submit-btn">Kirim Reservasi ✦</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon">☕</span>
+          <div class="logo-text">
+            <span class="logo-main">QAF</span>
+            <span class="logo-sub">Coffee & Eatery</span>
+          </div>
+        </a>
+        <p>Tempat di mana setiap tegukan kopi membawa cerita dan setiap momen menjadi kenangan.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Menu Populer</h4>
+        <ul>
+          <li><a href="#menu">QAF Signature Latte</a></li>
+          <li><a href="#menu">Cold Brew Arabika</a></li>
+          <li><a href="#menu">Matcha Latte</a></li>
+          <li><a href="#menu">Avocado Toast</a></li>
+          <li><a href="#menu">Tiramisu QAF</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">Karir</a></li>
+          <li><a href="#">Franchise</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 QAF Coffee & Eatery. All rights reserved. Made with ❤️ & ☕</p>
+    </div>
+  </footer>
+
+  <!-- ===== ORDER MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal" id="order-modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      <div class="modal-icon">🛒</div>
+      <h3 id="modal-title">Pesan Item</h3>
+      <p id="modal-item"></p>
+      <p id="modal-price"></p>
+      <p class="modal-note">Hubungi kami via WhatsApp untuk melanjutkan pesanan atau kunjungi kami langsung!</p>
+      <div class="modal-actions">
+        <a href="#" class="btn-primary" id="modal-wa-btn">WhatsApp Kami 💬</a>
+        <button class="btn-outline" onclick="closeModal()">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SUCCESS TOAST ===== -->
+  <div class="toast" id="success-toast">
+    <span>✅</span> Reservasi berhasil dikirim! Kami akan menghubungi Anda segera.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
